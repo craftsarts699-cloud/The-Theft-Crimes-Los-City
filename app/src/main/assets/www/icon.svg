@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1026"/>
+      <stop offset="52%" stop-color="#7e2255"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#sky)"/>
+  <circle cx="256" cy="240" r="120" fill="url(#sun)"/>
+  <rect x="64" y="256" width="52" height="190" fill="#090d1a"/>
+  <rect x="122" y="210" width="60" height="236" fill="#0d1324"/>
+  <rect x="190" y="160" width="56" height="286" fill="#070a14"/>
+  <rect x="254" y="185" width="62" height="261" fill="#0f172a"/>
+  <rect x="324" y="220" width="54" height="226" fill="#090d1a"/>
+  <rect x="384" y="268" width="64" height="178" fill="#0d1324"/>
+  <rect x="0" y="346" width="512" height="166" fill="#060913"/>
+  <text x="256" y="422" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="112" letter-spacing="6" fill="#fbbf24">LC</text>
+</svg>

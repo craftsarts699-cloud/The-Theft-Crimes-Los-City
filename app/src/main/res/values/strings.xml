@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">The Theft Crimes : Los City</string>
+    <string name="loading_title">The Theft Crimes : Los City</string>
+    <string name="loading_subtitle">Loading offline 3D world…</string>
+    <string name="loading_present">ULTRA GAMES PRESENT</string>
+    <string name="rotate_title">Rotate to Landscape</string>
+    <string name="rotate_body">The Theft Crimes : Los City plays in fullscreen landscape mode for the best joystick controls and 3D view.</string>
+    <string name="rotate_action">Enter Fullscreen Landscape</string>
+    <string name="rotate_continue">Continue Anyway</string>
+    <string name="error_title">Could Not Load 3D World</string>
+    <string name="error_retry">Retry</string>
+    <string name="offline_badge">Offline Mode Ready</string>
+    <string name="cover_content_desc">The Theft Crimes Los City key artwork</string>
+    <string name="apk_fab_content_desc">Download APK or share via Google Drive</string>
+    <string name="apk_dialog_title">Download &amp; Share APK</string>
+    <string name="apk_dialog_subtitle">Save this game or upload to Google Drive</string>
+    <string name="apk_close_desc">Close APK share dialog</string>
+    <string name="apk_reading_info">Reading installed package…</string>
+    <string name="apk_drive_ready">Drive Ready</string>
+    <string name="apk_drive_fallback">Share Sheet</string>
+    <string name="apk_exporting_percent">Preparing APK… %1$d%%</string>
+    <string name="apk_action_download">Download APK to Device</string>
+    <string name="apk_action_drive">Share via Google Drive</string>
+    <string name="apk_action_share_other">Other Share Apps</string>
+    <string name="apk_saved_message">Saved to %1$s</string>
+    <string name="apk_drive_opened">Opened Google Drive upload screen.</string>
+    <string name="apk_share_opened">Opened share sheet — choose Google Drive or any app.</string>
+</resources>

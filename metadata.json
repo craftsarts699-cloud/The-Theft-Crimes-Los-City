@@ -1,0 +1,6 @@
+{
+  "name": "The Theft Crimes : Los City",
+  "description": "Ultra Games Present — The Theft Crimes : Los City. A 3D heist cutscene with bank alarm, police car-exit warning, helicopter escape, and Los City street exploration with live radar map.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
